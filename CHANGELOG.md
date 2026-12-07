@@ -5,6 +5,10 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ## [Unreleased]
 
+### 🐛 Bug Fixes
+
+- **ci**: Keep every pre-commit run on main ([cf84a57](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/cf84a5702e96008b82825d7315a9b66a28c50fea))
+
 ### 📝 Documentation
 
 - **license**: Name the copyright holder ([e083d22](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/e083d228e8547e47e4540576e582ebcec50de547))
