@@ -33,6 +33,10 @@ jobs:
           platform: ${{ vars.RENOVATE_PLATFORM }}
           git-author: ${{ vars.RENOVATE_GIT_AUTHOR }}
           preset: ${{ vars.RENOVATE_PRESET }}
+          # Credentials for registries whose anonymous quota a run runs into.
+          # A JSON array as a secret at user level, because a rule carries a
+          # token; a repository configuration cannot supply hostRules.
+          host-rules: ${{ secrets.RENOVATE_HOST_RULES }}
           # Early warning, both optional: an Uptime Kuma push URL as a secret
           # and "true" as a variable for the "Renovate coverage" issue.
           heartbeat-url: ${{ secrets.RENOVATE_HEARTBEAT_URL }}
