@@ -15,6 +15,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### ⬆️ Dependencies
 
+- **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.3 → v1.3.0 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.1 → v1.2.3 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.0 → v1.2.1 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.1.3 → v1.2.0 )
@@ -23,6 +24,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### 🔧 CI/Build
 
+- **pre-commit**: Reject customer terms in this public repository ([f3bce39](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/f3bce39f1a749e9767ba0c0c23d1df39c62878ce))
 - **renovate**: Pass the host rules of the registries ([dcf3c67](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/dcf3c6755fc33cafec6a906b1a303bbd434014d3))
 - **workflows**: Gate renovate branches and cache the test deps ([880c9c6](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/880c9c67c2e47806918a8f4be40c09295eb4a18f))
 - **workflows**: Take over the english workflow templates ([fb651e2](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/fb651e296d9ef9bacba5a8abe39947f3bb5a02cb))
