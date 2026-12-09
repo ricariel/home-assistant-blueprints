@@ -42,7 +42,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Raise the version
-        uses: https://git.zyria.de/pyrox/actions/semver-bump@v1
+        uses: https://git.zyria.de/pyrox/actions/semver-bump@v2
         with:
           # NOT the built-in token: a tag pushed with it starts no further
           # workflows (loop guard). But the tag is meant to do exactly

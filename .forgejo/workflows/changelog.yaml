@@ -53,7 +53,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Create the changelog
-        uses: https://git.zyria.de/pyrox/actions/changelog@v1
+        uses: https://git.zyria.de/pyrox/actions/changelog@v2
         with:
           token: ${{ secrets.token || secrets.GITHUB_TOKEN }}
           branch: ${{ inputs.branch }}
