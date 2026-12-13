@@ -24,6 +24,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### 🔧 CI/Build
 
+- **pre-commit**: Run the hooks on pull requests ([dee2d5e](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/dee2d5e0e8eb00032c409146002de3f95cf43bd5))
 - **workflows**: Bind the shared actions at @v2 ([690f5d6](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/690f5d6b54b1380667d99446e788f6c3d29a6837))
 - **pre-commit**: Reject customer terms in this public repository ([f3bce39](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/f3bce39f1a749e9767ba0c0c23d1df39c62878ce))
 - **renovate**: Pass the host rules of the registries ([dcf3c67](https://git.zyria.de/pyrox/home-assistant-blueprints/commit/dcf3c6755fc33cafec6a906b1a303bbd434014d3))
