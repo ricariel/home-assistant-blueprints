@@ -15,6 +15,7 @@ Generated automatically from [Conventional Commits](https://www.conventionalcomm
 
 ### ⬆️ Dependencies
 
+- **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.3.0 → v1.4.1 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.3 → v1.3.0 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.1 → v1.2.3 )
 - **deps**: Update pre-commit hook pyrox/pre-commit-hooks ( v1.2.0 → v1.2.1 )
